@@ -1,7 +1,7 @@
 url: https://www.cacem.fr
-status: up
-code: 200
-responseTime: 1381
-lastUpdated: 2026-12-21T01:46:41.747Z
+status: down
+code: 503
+responseTime: 488
+lastUpdated: 2026-12-21T13:33:18.114Z
 startTime: 2022-04-17T13:46:38.000Z
 generator: Upptime <https://github.com/upptime/upptime>
