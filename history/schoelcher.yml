@@ -1,7 +1,7 @@
 url: https://www.mairie-schoelcher.fr
-status: up
-code: 200
-responseTime: 2352
-lastUpdated: 2026-12-25T02:52:13.206Z
+status: down
+code: 503
+responseTime: 480
+lastUpdated: 2026-12-26T02:43:35.520Z
 startTime: 2022-04-17T13:46:43.000Z
 generator: Upptime <https://github.com/upptime/upptime>
